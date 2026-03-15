@@ -1,13 +1,13 @@
-package com.gavuragrznar.Kniznica;
+package sk.umb.prg3.kniznica_be;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class KniznicaApplication {
+public class KniznicaBeApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(KniznicaApplication.class, args);
+		SpringApplication.run(KniznicaBeApplication.class, args);
 	}
 
 }
