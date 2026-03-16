@@ -26,14 +26,19 @@ public class KnihaController {
     }
 
     @GetMapping("/{id}")
-    public KnihaResponseDto getKnihaById(@PathVariable long id) {
+    public KnihaResponseDto getKnihaById(@PathVariable Long id) {
         return new KnihaResponseDto(1L, "Peter Lynch", "One up on Wall Street", "ISBN12A69C");
     }
 
     @PutMapping("/{id}")
-    public KnihaResponseDto updateKniha(@PathVariable long id, @RequestBody KnihaRequestDto request) {
+    public KnihaResponseDto updateKniha(@PathVariable Long id, @RequestBody KnihaRequestDto request) {
         return new KnihaResponseDto(id, request.getAutorMeno() + " " + request.getAutorPriezvisko(),
                 request.getNazov(), request.getIsbn());
+    }
+
+    @DeleteMapping("/{id}")
+    public void deleteKnihaById(@PathVariable Long id) {
+
     }
 
 }

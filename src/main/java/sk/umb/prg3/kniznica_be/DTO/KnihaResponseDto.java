@@ -1,7 +1,7 @@
 package sk.umb.prg3.kniznica_be.DTO;
 
 public class KnihaResponseDto {
-    private long id;
+    private Long id;
     private String autor;
     private String nazov;
     private String isbn;
@@ -10,14 +10,14 @@ public class KnihaResponseDto {
 
     }
 
-    public KnihaResponseDto(long id, String autor, String nazov, String isbn) {
+    public KnihaResponseDto(Long id, String autor, String nazov, String isbn) {
         this.id = id;
         this.autor = autor;
         this.nazov = nazov;
         this.isbn = isbn;
     }
 
-    public long getId() {
+    public Long getId() {
         return id;
     }
 
