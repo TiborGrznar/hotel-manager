@@ -25,5 +25,10 @@ public class KnihaController {
         return knihy;
     }
 
+    @GetMapping("/{id}")
+    public KnihaResponseDto getKnihaById(@PathVariable long id) {
+        return new KnihaResponseDto(1L, "Peter Lynch", "One up on Wall Street", "ISBN12A69C");
+    }
+
 
 }
