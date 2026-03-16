@@ -30,5 +30,10 @@ public class KnihaController {
         return new KnihaResponseDto(1L, "Peter Lynch", "One up on Wall Street", "ISBN12A69C");
     }
 
+    @PutMapping("/{id}")
+    public KnihaResponseDto updateKniha(@PathVariable long id, @RequestBody KnihaRequestDto request) {
+        return new KnihaResponseDto(id, request.getAutorMeno() + " " + request.getAutorPriezvisko(),
+                request.getNazov(), request.getIsbn());
+    }
 
 }
