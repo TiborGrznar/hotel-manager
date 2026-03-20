@@ -1,4 +1,4 @@
-package sk.umb.prg3.kniznica_be.persistance;
+package sk.umb.prg3.kniznica_be.persistence;
 
 import sk.umb.prg3.kniznica_be.dto.TestDto;
 
