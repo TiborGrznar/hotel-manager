@@ -5,6 +5,8 @@ public class ZakaznikRequestDto {
     private String priezvisko;
     private String kontakt;
 
+    public ZakaznikRequestDto() {}
+
     public ZakaznikRequestDto(String meno, String priezvisko, String kontakt) {
         this.meno = meno;
         this.priezvisko = priezvisko;

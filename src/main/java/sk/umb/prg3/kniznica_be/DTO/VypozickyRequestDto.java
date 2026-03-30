@@ -4,6 +4,8 @@ public class VypozickyRequestDto {
     private Long zakaznikId;
     private Long knihaId;
 
+    public VypozickyRequestDto() {}
+
     public VypozickyRequestDto(Long zakaznikId, Long knihaId) {
         this.zakaznikId = zakaznikId;
         this.knihaId = knihaId;
